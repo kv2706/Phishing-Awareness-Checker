@@ -1,0 +1,60 @@
+"""
+Mock breached account dataset
+--------------------------------
+⚠️ Disclaimer:
+This is only MOCK data created for testing a breach checker project.
+It does not contain any real leaked credentials.
+"""
+
+# A list of dictionaries to simulate breached accounts
+BREACHED_ACCOUNTS = [
+    {"email": "john.doe@example.com", "username": "johndoe", "source": "MockSite A (2021)", "password": "password123"},
+    {"email": "jane.smith@example.org", "username": "janesmith", "source": "MockSite B (2020)", "password": "qwerty!@#"},
+    {"email": "alice.wonderland@example.net", "username": "alicew", "source": "MockSite C (2019)", "password": "alice2020"},
+    {"email": "bob.builder@example.com", "username": "builderbob", "source": "MockSite D (2022)", "password": "canwefixit"},
+    {"email": "charlie.brown@example.org", "username": "charlieb", "source": "MockSite E (2018)", "password": "snoopyLove"},
+    {"email": "eve.hacker@example.com", "username": "eve", "source": "MockSite F (2023)", "password": "123456789"},
+    {"email": "michael.scott@dundermifflin.com", "username": "worldsbestboss", "source": "PaperCo Leak (2021)", "password": "worldsbestboss"},
+    {"email": "dwight.schrute@dundermifflin.com", "username": "schrute", "source": "PaperCo Leak (2021)", "password": "beetsbears"},
+    {"email": "pam.beesly@dundermifflin.com", "username": "pambeesly", "source": "PaperCo Leak (2021)", "password": "artl0ver"},
+    {"email": "jim.halpert@dundermifflin.com", "username": "jhalpert", "source": "PaperCo Leak (2021)", "password": "prankking"},
+    {"email": "tony.stark@avengers.com", "username": "ironman", "source": "StarkNet Breach (2020)", "password": "iamironman"},
+    {"email": "steve.rogers@avengers.com", "username": "captain", "source": "StarkNet Breach (2020)", "password": "shield1945"},
+    {"email": "bruce.banner@avengers.com", "username": "hulk", "source": "StarkNet Breach (2020)", "password": "hulksmash"},
+    {"email": "natasha.romanoff@avengers.com", "username": "blackwidow", "source": "StarkNet Breach (2020)", "password": "blackwidow"},
+    {"email": "thor.odinson@avengers.com", "username": "thor", "source": "StarkNet Breach (2020)", "password": "mjolnir"},
+    {"email": "luke.skywalker@jedi.com", "username": "lukeskywalker", "source": "GalacticNet Leak (2019)", "password": "usetheforce"},
+    {"email": "leia.organa@jedi.com", "username": "princessleia", "source": "GalacticNet Leak (2019)", "password": "princess123"},
+    {"email": "han.solo@falcon.com", "username": "hansolo", "source": "GalacticNet Leak (2019)", "password": "kesselrun"},
+    {"email": "darth.vader@empire.com", "username": "vader", "source": "EmpireDB Hack (2022)", "password": "darkside"},
+    {"email": "palpatine@empire.com", "username": "emperor", "source": "EmpireDB Hack (2022)", "password": "unlimitedpower"},
+    {"email": "frodo.baggins@shire.net", "username": "frodo", "source": "MiddleEarth Breach (2018)", "password": "ringbearer"},
+    {"email": "samwise.gamgee@shire.net", "username": "samwise", "source": "MiddleEarth Breach (2018)", "password": "poTatoes"},
+    {"email": "gandalf@istari.org", "username": "gandalf", "source": "MiddleEarth Breach (2018)", "password": "youshallnotpass"},
+    {"email": "aragorn@gondor.net", "username": "strider", "source": "MiddleEarth Breach (2018)", "password": "strider"},
+    {"email": "legolas@elfmail.com", "username": "legolas", "source": "MiddleEarth Breach (2018)", "password": "archerking"},
+    {"email": "harry.potter@hogwarts.edu", "username": "harry", "source": "WizardNet Leak (2021)", "password": "expelliarmus"},
+    {"email": "hermione.granger@hogwarts.edu", "username": "hermione", "source": "WizardNet Leak (2021)", "password": "leviosa"},
+    {"email": "ron.weasley@hogwarts.edu", "username": "ron", "source": "WizardNet Leak (2021)", "password": "scabbers123"},
+    {"email": "albus.dumbledore@hogwarts.edu", "username": "dumbledore", "source": "WizardNet Leak (2021)", "password": "elderwand"},
+    {"email": "severus.snape@hogwarts.edu", "username": "snape", "source": "WizardNet Leak (2021)", "password": "halfbloodprince"},
+    {"email": "katniss.everdeen@district12.org", "username": "katniss", "source": "CapitolDB Breach (2019)", "password": "mockingjay"},
+    {"email": "peeta.mellark@district12.org", "username": "peeta", "source": "CapitolDB Breach (2019)", "password": "bakerboy"},
+    {"email": "gale.hawthorne@district12.org", "username": "gale", "source": "CapitolDB Breach (2019)", "password": "hunter123"},
+    {"email": "joker@gotham.com", "username": "joker", "source": "Arkham Breach (2020)", "password": "whysoserious"},
+    {"email": "bruce.wayne@gotham.com", "username": "batman", "source": "WayneNet Leak (2020)", "password": "iambatman"},
+    {"email": "alfred.pennyworth@gotham.com", "username": "alfred", "source": "WayneNet Leak (2020)", "password": "batbutler"},
+    {"email": "clark.kent@dailyplanet.com", "username": "superman", "source": "Metropolis Breach (2021)", "password": "superman"},
+    {"email": "lois.lane@dailyplanet.com", "username": "loislane", "source": "Metropolis Breach (2021)", "password": "reporterlife"},
+    {"email": "lex.luthor@lexcorp.com", "username": "lexluthor", "source": "LexCorp Breach (2019)", "password": "kryptonite"},
+    {"email": "arthur.curry@atlantis.com", "username": "aquaman", "source": "OceanDB Leak (2022)", "password": "aquaman"},
+    {"email": "barry.allen@ccpd.com", "username": "flash", "source": "SpeedForce Breach (2019)", "password": "fastestman"},
+    {"email": "wally.west@ccpd.com", "username": "kidflash", "source": "SpeedForce Breach (2019)", "password": "kidflash"},
+    {"email": "diana.prince@themiscira.org", "username": "wonderwoman", "source": "AmazonNet Leak (2018)", "password": "wonderwoman"},
+    {"email": "peter.parker@dailybugle.com", "username": "spiderman", "source": "Bugle Breach (2021)", "password": "spiderman"},
+    {"email": "mary.jane@dailybugle.com", "username": "mj", "source": "Bugle Breach (2021)", "password": "redheadMJ"},
+    {"email": "miles.morales@dailybugle.com", "username": "miles", "source": "Bugle Breach (2021)", "password": "spiderverse"},
+    {"email": "doctor.strange@sanctum.com", "username": "drstrange", "source": "MysticDB Leak (2020)", "password": "slingring"},
+    {"email": "wanda.maximoff@avengers.com", "username": "scarletwitch", "source": "MysticDB Leak (2020)", "password": "scarletwitch"},
+    {"email": "vision@avengers.com", "username": "vision", "source": "MysticDB Leak (2020)", "password": "mindstone"},
+]
